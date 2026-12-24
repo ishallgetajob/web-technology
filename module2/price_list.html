@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Price List</title>
+</head>
+<body>
+    <h1>Restaurant Menu</h1>
+
+    <!-- Restaurant Menu Table -->
+    <table border="1" cellpadding="8" cellspacing="0" width="50%">
+        <caption>Food and Drinks Price List</caption>
+
+        <!-- Table head with merged headings -->
+        <thead>
+            <tr>
+                <th rowspan="2">Category</th>
+                <th rowspan="2">Item</th>
+                <th colspan="2"> Price (Rs)</th>
+            </tr>
+            <tr>
+                <th>Half Plate</th>
+                <th>Full Plate</th>
+            </tr>
+        </thead>
+        <!-- table body containing menu items -->
+        <tbody align="center">
+
+            <!-- Momo Category -->
+            <tr>
+                <th rowspan="3">Momo</th>
+                <td>Veg</td>
+                <td>50</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>Buff</td>
+                <td>70</td>
+                <td>140</td>
+            </tr>
+            <tr>
+                <td>Chicken</td>
+                <td>85</td>
+                <td>170</td>
+            </tr>
+
+            <!-- Chowmein Category -->
+            <tr>
+                <th rowspan="3">Chowmein</th>
+                <td>Veg</td>
+                <td>60</td>
+                <td>120</td>
+            </tr>
+            <tr>
+                <td>Buff</td>
+                <td>90</td>
+                <td>180</td>
+            </tr>
+            <tr>
+                <td>Chicken</td>
+                <td>100</td>
+                <td>200</td>
+            </tr>
+
+            <!-- Drinks Category -->
+            <tr>
+                <th rowspan="4">Drinks</th>
+                <td>Milk Tea</td>
+                <td colspan="2">30 per cup</td>
+            </tr>
+            <tr>
+                <td>Black Tea</td>
+                <td colspan="2">15 per cup</td>
+            </tr>
+            <tr><td>Milk Coffee</td><td colspan="2">50 per cup</td></tr>
+            <tr><td>Cold Drinks</td><td colspan="2">50 per bottle</td></tr>
+        </tbody>
+
+        <!-- Table footer containing opening hours -->
+        <tfoot>
+            <tr>
+                <th colspan="4">Opening Hours: 8 AM - 8 PM</th>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
