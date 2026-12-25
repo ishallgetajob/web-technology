@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation with HTML5</title>
+</head>
+<body>
+    <h1>Exam Registration Form</h1>
+
+    <!-- Form with HTML5 validation -->
+    <form method="post">
+
+        <!-- name -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+        
+        <!-- mobile no. with 10 digits -->
+        <label for="mobile">Mobile No:</label>
+        <input type="tel" id="mobile" name="mobile" 
+                pattern="[0-9]{10}"
+                maxlength="10"
+                placeholder="Enter you mobile number"
+                title="Mobile number must contain exactly 10 digits required"><br><br>
+        
+        <!-- email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email id" required><br><br>
+
+        <!-- age with min 16 and max 40 -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"
+                min="16" max="40"
+                placeholder="16 to 40" required><br><br>
+
+        <!-- portfolio with valid link -->
+        <label for="portfolio">Portfolio Link:</label>
+        <input type="url" id="portfolio" name="portfolio"
+                placeholder="https://example.com" required><br><br>
+
+        <!-- Exam date -->
+        <label for="date">Exam Date:</label>
+        <input type="date" id="date" name="date" required><br><br>
+        
+        <!-- Confidence Level -->
+        <label for="confidence">Confidence Level:</label>
+        1<input type="range" id="confidence" name="confidence"
+                min="1" max="10" value="5" required>10<br><br>
+
+        <!-- Form buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

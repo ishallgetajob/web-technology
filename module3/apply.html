@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload</title>
+</head>
+<body>
+    <h1>Job Application</h1>
+
+    <!-- POST is used to send files through the request body.
+         multipart/form-data is used to upload files along
+         with other form data. -->
+    <form method="post" enctype="multipart/form-data">
+
+    <!-- CV upload -->
+    <label for="cv">Upload CV:</label>
+    <input type="file" id="cv" name="cv" accept=".pdf, .doc, .docx" required>
+    <br><br>
+
+    <!-- Photo upload -->
+    <label for="photo">Upload Photo:</label>
+    <input type="file" id="photo" name="photo" accept="image/*" required>
+    <br><br>
+
+    <!-- Hidden job code -->
+    <input type="hidden" name="jobcode" value="JOB67">
+
+    <!-- Form buttons -->
+    <input type="submit" value="Apply">
+    <input type="reset" value="Clear">
+
+</form>
+</body>
+</html>
