@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+</head>
+<body>
+    <h1>College Admission Form</h1>
+
+    <!-- Personal Details -->
+    <fieldset>
+        <legend>Personal Details</legend>
+        
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+    </fieldset> <br>
+
+    <!-- Academic Details -->
+    <fieldset>
+        <legend>Academic Details</legend>
+        
+        <label for="school">School Name:</label>
+        <input type="text" id="school" name="school-name" required>
+        <br><br>
+
+        <label for="stream">+2 Stream:</label>
+        <select id="stream" name="stream">
+            <option value="science">Science</option>
+            <option value="management">Management</option>
+            <option value="humanities">Humanities</option>
+            <option value="education">Education</option>
+        </select>
+
+        <label for="gpa">GPA:</label>
+        <input type="number" id="gpa" name="gpa"
+                min="0" max="4" step="0.01" required>
+    </fieldset><br>
+
+    <!-- Documents -->
+    <fieldset>
+        <legend>Documents</legend>
+
+        <label for="photo">Upload Photo:</label>
+        <input type="file" id="photo" na,e="photo"
+                accept="image/* required">
+        <br><br>
+
+        <label for="transcript">Upload Transcript: </label>
+        <input type="file" id="transcript" name="transcript"
+                accept=".pdf, image/*" required>
+    </fieldset><br>
+
+    <input type="checkbox" id="declaration" name="declaration" required>
+    <label for="declaration">
+        I declare that all the info provided is correct.
+    </label><br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</body>
+</html>
