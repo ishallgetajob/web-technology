@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <!-- Registration form -->
+    <form method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="pw">Password:</label>
+        <input type="password" id="pw" name="password" required><br><br>
+
+        <label for="confirm">Confirm Password:</label>
+        <input type="password" id="confirm" name="confirm" required><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" required><br><br>
+
+        <!-- Gender -->
+        Gender:
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <!-- hobbies -->
+        Hobbies:
+        <input type="checkbox" id="reading" name="hobbies" value="reading">
+        <label for="reading">Reading</label>
+        
+        <input type="checkbox" id="music" name="hobbies" value="music">
+        <label for="music">Music</label>
+
+        <input type="checkbox" id="coding" name="hobbies" value="coding">
+        <label for="coding">Coding</label><BR><BR>
+
+        <!-- program selection -->
+        <label for="program">Program:</label>
+        <select id="program" name="program">
+            <option value="csit">BScCSIT</option>
+            <option value="bca">BCA</option>
+            <option value="bim">BIM</option>
+            <option value="bba">BBA</option>
+        </select><br><br>
+
+        <!-- address -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name3="address" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <!-- form buttons -->
+        <input type="submit" id="submit" value="Submit">
+        <input type="reset" id="reset" value="Reset">
+</body>
+</html>
