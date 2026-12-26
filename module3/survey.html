@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Survey</title>
+</head>
+<body>
+
+    <!-- Course survey based on the given output -->
+    <h2>Course Survey</h2>
+
+    <form method="get">
+        <table cellpadding="5">
+        <tr>
+            <td><label for="email">Email:</label></td>
+            <td><input type="email" id="email" name="email" placeholder="you@gmail.com">
+        </td>
+        </tr>
+
+        <tr>
+            <td><label for="age">Age:</label></td>
+            <td><input type="number" id="age" name="age" min="15" max="30"></td> 
+        </tr>
+
+        <tr>
+            <td><label for="rate">Rating (1 to 10):</label> </td>
+            <td><input type="range" id="rate" name="rate"> </td>
+        </tr>
+
+        <tr>
+            <td><label for="link">Github link:</label> </td>
+            <td><input type="text" id="link" name="link"> </td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td><input type="submit" value="Send"> </td>
+        </tr>
+
+        </table>
+    </form>
+</body>
+</html>
