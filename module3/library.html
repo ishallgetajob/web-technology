@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Membership</title>
+</head>
+<body>
+    <h1>Library Membership Form</h1>
+
+    <!-- library form based on the given output -->
+    <form method="post" enctype="multipart/form-data">
+       
+        <!-- member details  -->
+        <fieldset>
+            <legend>Member Details</legend>
+
+            <label for="name">Full name: </label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <br><br>
+
+            <label for="dob">Date of Birth: </label>
+            <input type="date" id="dob" name="dob"><br><br>
+
+            Member type:
+            <input type="radio" id="student" name="member" value="student">
+            <label for="student">Student</label>
+            <input type="radio" id="teacher" name="member" value="teacher">
+            <label for="teacher">Teacher</label>
+        </fieldset>
+
+        <!-- preferences -->
+        <fieldset>
+            <legend>Preferences</legend>
+
+            Favourite sections:
+            <input type="checkbox" id="it" name="fav-sec" value="it">
+            <label for="it">IT</label>
+            <input type="checkbox" id="novels" name="fav-sec" value="novels">
+            <label for="novels">Novels</label>
+            <input type="checkbox" id="science" name="fav-sec" value="science">
+            <label for="science">Science</label><br><br>
+
+            <label for="plan">Plan:</label>
+            <select id="plan" name="plan">
+                <option value="6months">6 months</option>
+                <option value="1year">1 year</option>
+            </select><br><br>
+
+            Note:<br>
+            <textarea id="note" name="note" rows="4" cols="40"></textarea>
+            <br><br>
+
+            <label for="photo">Photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+
+        </fieldset>
+        <br>
+
+        <!-- form buttons -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+</html>
