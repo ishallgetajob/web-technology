@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <!-- course feedback using GET -->
+    <h1>Course Feedback Form</h1>
+
+    <form action="feedback.html" method="get">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        Please rate the course:
+        <input type="radio" id="r1" name="rating" value="1">
+        <label for="r1">1</label>
+        <input type="radio" id="r2" name="rating" value="2">
+        <label for="r2">2</label>
+        <input type="radio" id="r3" name="rating" value="3">
+        <label for="r3">3</label>
+        <input type="radio" id="r4" name="rating" value="4">
+        <label for="r4">4</label>
+        <input type="radio" id="r5" name="rating" value="5">
+        <label for="r5">5</label><br><br>
+
+        What did you like?<br>
+        <input type="checkbox" id="teaching" name="liked" value="teaching">
+        <label for="teaching">Teaching Method</label>
+        <input type="checkbox" id="practical" name="liked" value="practical">
+        <label for="practical">Practical Classes</label>
+        <input type="checkbox" id="materials" name="liked" value="materials">
+        <label for="materials">Study Materials</label>
+        <input type="checkbox" id="environment" name="liked" value="environment">
+        <label for="environment">Study Environment</label>
+        <br><br>
+
+        <label for="semester">Semester: </label>
+        <select id="semester" name="semester">
+            <option value="1">First Semester</option>
+            <option value="2">Second Semester</option>
+            <option value="3">Third Semester</option>
+            <option value="4">Fourth Semester</option>
+            <option value="5">Fifth Semester</option>
+            <option value="6">Sixth Semester</option>
+            <option value="7">Seventh Semester</option>
+            <option value="8">Eighth Semester</option>
+        </select><br><br>
+
+        <!-- comments -->
+         <label for="comment">Comments</label><br>
+         <textarea id="comment" name="comment" rows="4" cols="30"></textarea>
+         <br><br>
+
+         <input type="submit" value="Submit">
+
+         <!-- url after the submission:
+          file:///C:/isha_602/labs/module3/feedback.html?name=skit&email=skit%40gmail.com&rating=3&liked=teaching&liked=environment&semester=5&comment=comment+sec -->
+    </form>
+</body>
+</html>
