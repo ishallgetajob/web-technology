@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Prime College">
+    <meta name="keywords" content="Prime College, Education, Nepal">
+    <meta name="author" content="Isha Shrestha">
+
+    <title>Prime College - About Us</title>
+</head>
+<body>
+    <!-- Semantic header and navigation -->
+    <header>
+        <img src="images/prime-logo.svg" width="150">
+        <h1>Prime College</h1>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a> </li>
+                <li><a href="about.html">About Us</a> </li>
+                <li><a href="programs.html">Programs</a> </li>
+                <li><a href="gallery.html">Gallery</a> </li>
+                <li><a href="admission.html">Admission</a> </li>
+                <li><a href="contact.html">Contact Us</a> </li>
+            </ul>
+        </nav>
+    </header><hr>
+
+    <main>
+        <section>
+            <h2>Student Admission Form</h2>
+            
+            <form action="admission.html" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name: </label>
+                    <input type="text" id="name" name="name" required>
+                    <br><br>
+
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" name="email" required>
+                    <br><br>
+                    
+                    <label for="phone">Phone Number: </label>
+                    <input type="tel" id="phone" name="phone" 
+                            pattern="{0-9}[10]" maxlength="10" required>
+                    <br><br>
+
+                    <label for="dob">Date of Birth: </label>
+                    <input type="date" id="dob" name="dob" required>
+                    <br><br>
+
+                    Gender:
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Ohter</label>
+                    <br><br>
+
+                    <label for="address">Address: </label><br>
+                    <textarea id="address" name="address"
+                                rows="3" cols="30" required>
+                    </textarea>
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Academic Information</legend>
+
+                    <label for="program">Select Program: </label>
+                    <select id="program" name="program" required>
+                        <option value="">Select a program</option>
+                        <option value="csit">BSc CSIT</option>
+                        <option value="bca">BCA</option>
+                        <option value="bim">BIM</option>
+                        <option value="bba">BBA</option>
+                        <option value="bbs">BBS</option>
+                    </select><br><br>
+
+                    <label for="school">Previous Institution: </label>
+                    <input type="text" id="school" name="school" required>
+                    <br><br>
+
+                    <label for="gpa">GPA: </label>
+                    <input type="number" id="gpa" name="gpa" min="0" max="4" step="0.01" required>
+
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>Documents</legend>
+                    <label for="photo">Passport Size Photo: </label>
+                    <input type="file" id="photo" name="photo"
+                            accept="image/*" required>
+                    <br><br>
+
+                    <label for="marksheet">Marksheet: </label>
+                    <input type="file" id="marksheet" name="marksheet"
+                            accept=".pdf, image/*" required>
+                </fieldset>
+                <br>
+
+                <input type="checkbox" id="declaration" name="declaration" required>
+                <label for="declaration">
+                    I declare that the provided information is correct.
+                </label>
+                <br><br>
+
+                <input type="submit" value="Submit Application">
+                <input type="reset" value="Reset">
+            </form>
+        </section>
+    </main>
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Prime College. All rights reserved.</p>
+        <p><small>Prepared by:Isha Shrestha</small></p>
+    </footer>
+</body>
+</html>
