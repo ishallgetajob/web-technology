@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Prime College">
+    <meta name="keywords" content="Prime College, Education, Nepal">
+    <meta name="author" content="Isha Shrestha">
+
+    <title>Prime College - About Us</title>
+</head>
+<body>
+    <!-- Semantic header and navigation -->
+    <header>
+        <img src="images/prime-logo.svg" width="150">
+        <h1>Prime College</h1>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a> </li>
+                <li><a href="about.html">About Us</a> </li>
+                <li><a href="programs.html">Programs</a> </li>
+                <li><a href="gallery.html">Gallery</a> </li>
+                <li><a href="admission.html">Admission</a> </li>
+                <li><a href="contact.html">Contact Us</a> </li>
+            </ul>
+        </nav>
+    </header><hr>
+
+    <main>
+        <section>
+            <h2>Contact Information</h2>
+
+            <address>
+                Prime College<br>
+                Khusibun, Nayabazar, Kathmandu, Nepal <br>
+                Email: <a href="mailto:info@prime.edu.np">
+                    info@prime.edu.np
+                </a><br>
+                Website: <a href="https://www.prime.edu.np" target="_blank">
+                    www.prime.edu.np
+                </a>
+            </address>
+        </section>
+
+        <section>
+            <h2>Our Location</h2>
+            <iframe src="https://maps.google.com/maps?q=Prime+College+Kathmandu&output=embed"
+                title="Google Maps location of Prime College"
+                width="480" height="270">
+            </iframe>
+        </section>
+
+        <section>
+            <h2>Send Us a Message</h2>
+            <form action="contact.html" method="post">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message"
+                            rows="5" cols="40" required></textarea>
+                <br><br>
+
+                <input type="submit" value="Send Message">
+                <input type="reset" value="Reset">
+            </form>
+        </section>
+    </main>
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Prime College. All rights reserved.</p>
+        <p><small>Prepared by: Isha Shrestha</small></p>
+    </footer>
+</body>
+</html>
